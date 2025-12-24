@@ -1,0 +1,8 @@
+{
+  "name": "Mohamed Moharram - Master Chef Portfolio",
+  "description": "A high-end, 3D interactive portfolio for Senior Sous Chef Mohamed Moharram, showcasing 25+ years of culinary excellence in Egypt's finest resorts.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
